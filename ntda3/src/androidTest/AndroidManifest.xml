@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Test-only opaque full-screen activity used to cover NiPlayActivity in
+         OverlayCoverRegressionTest. Theme.Holo is opaque and available from API 13,
+         so the androidTest APK stays minSdk 19 compatible. Exported because the
+         instrumentation thread runs in the TARGET app's uid, so a non-exported
+         test-package activity would be rejected cross-uid; this APK is bench-only
+         and never distributed. -->
+    <application>
+        <activity
+            android:name="com.shilapi.niplay.ntda3.CoverActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Holo.NoActionBar.Fullscreen" />
+    </application>
+
+</manifest>

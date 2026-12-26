@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="usb_mode_app_name">USB Device Mode</string>
+    <string name="usb_mode_already_device">USB is already in Device mode</string>
+    <string name="usb_mode_switched">Switched USB to Device mode (adb available)</string>
+    <string name="usb_mode_toggle_unverified">Requested USB mode switch, but Device mode was not confirmed within 2 seconds</string>
+    <string name="usb_mode_switch_rejected">USB mode switch refused: %1$s</string>
+    <string name="usb_mode_switch_failed">USB mode switch failed: %1$s</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widi_app_name">NTDA3 Wi-Di 测试</string>
+    <string name="widi_subtitle">原厂 HSAE 射频切换 + WifiP2pManager 发现与连通性测试</string>
+    <string name="widi_channel_label">GO 信道：</string>
+    <string name="widi_channel_auto">自动 (oc=0)</string>
+    <string name="widi_channel_24g">2.4G (ch6)</string>
+    <string name="widi_channel_5g">5G (ch36)</string>
+    <string name="widi_btn_start_go">启动 Wi-Di GO (createGroup)</string>
+    <string name="widi_btn_discover">P2P 发现/监听 (discoverPeers)</string>
+    <string name="widi_btn_refresh">刷新状态</string>
+    <string name="widi_btn_stop">停止组</string>
+    <string name="widi_btn_reset_persistent">重置持久组</string>
+    <string name="widi_card_radio_title">1. 原厂射频与 P2P 状态</string>
+    <string name="widi_card_group_title">2. Wi-Di 组信息与连接凭据（控制面）</string>
+    <string name="widi_card_peers_title">3. 手机发现与关联状态</string>
+    <string name="widi_card_probe_title">4. 手机 TCP/HTTP 连通性验证</string>
+    <string name="widi_card_logs_title">事件日志</string>
+    <string name="widi_peer_connect_client">作为客户端连接 (intent=0)</string>
+    <string name="widi_peer_connect_go">作为GO连接 (intent=15)</string>
+    <string name="widi_f46_notice">提示 (F46)：在原厂 NTDA3_P350 bcmdhd.ko 上，控制面显示 GO 就绪（AP-ENABLED / 192.168.49.1）不代表空口真正发射信标（wl_cfg80211_start_ap 因 cfg-&gt;ap_info == NULL 静默返回 0）。请以手机真实扫描发现并访问下方 HTTP 探针为准。</string>
+</resources>

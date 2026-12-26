@@ -1,0 +1,127 @@
+plugins {
+    id 'com.android.library'
+}
+
+// Input for Api19RuntimeApiGuardTest: the jars packaged into the APK plus the merged dex of the
+// head-unit probe app (:ntda3, hardcoded minSdk 19) that actually ships to the car. The test
+// cannot derive either from its own JVM classpath (which mixes in Robolectric and Mockito), so
+// Gradle records both here. Judging the dex keeps D8-desugared indy machinery from producing
+// false positives that .class scanning cannot avoid.
+def api19GuardManifest = layout.buildDirectory.file('api19-runtime-guard/guard-inputs.txt')
+def ntda3MergedDexDir = new File(rootDir, 'ntda3/build/intermediates/dex/debug/mergeDexDebug')
+android {
+    namespace = 'com.shilapi.xcertplay.shared'
+    compileSdk = 37
+    def nativePlatform = providers.gradleProperty('xcertplayNativePlatform').orElse('android-24').get()
+    def nativeNdkVersion = providers.gradleProperty('xcertplayNdkVersion').orElse('28.2.13676358').get()
+    def engineMinSdk = providers.gradleProperty('xcertplayMinSdk').orElse('24').get().toInteger()
+    def targetAbis = providers.gradleProperty('xcertplayAbis')
+        .orElse('arm64-v8a,armeabi-v7a,x86,x86_64').get().split(',').collect { it.trim() }.findAll { it }
+
+    defaultConfig {
+        minSdk = engineMinSdk
+        consumerProguardFiles 'ambient-consumer-rules.pro'
+        targetSdk = 37
+
+        ndk {
+            abiFilters.addAll(targetAbis)
+        }
+
+        externalNativeBuild {
+            ndkBuild {
+                arguments "APP_PLATFORM=${nativePlatform}"
+            }
+        }
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+    ndkVersion = nativeNdkVersion
+    externalNativeBuild {
+        ndkBuild {
+            path = file('src/main/jni/Android.mk')
+        }
+    }
+    buildFeatures {
+        // Geely/Lynk head-unit input API (com.geely.inputservice); declarations in src/main/aidl.
+        aidl true
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+    testOptions {
+        unitTests.all { testTask ->
+            testTask.dependsOn 'writeApi19RuntimeClasspathManifest'
+            // The manifest decides what the guard judges (build mode and head-unit dex). Without it
+            // as an input the test task stays up-to-date across a modern/API 19 switch and reports
+            // the previous run's skips as a pass.
+            testTask.inputs.file(api19GuardManifest.get().asFile)
+            testTask.systemProperty 'xcertplay.api19.guardInputs', api19GuardManifest.get().asFile.absolutePath
+        }
+    }
+    // Direct calls to APIs newer than minSdk (19 on the head-unit build) fail the build.
+    // Complements Api19RuntimeApiGuardTest, which owns the Java 8 core-library half.
+    // The baseline absorbs 177 pre-existing NewApi hits in runtime-version-gated classes
+    // (vendorIntegration / Api21 wrappers, gated at call sites lint cannot prove); NEW
+    // direct calls still fail the build. Reviewing those 177 is tracked follow-up work.
+    lint {
+        baseline = file('lint-baseline.xml')
+        error 'NewApi', 'DrawAllocation', 'Recycle', 'StaticFieldLeak', 'WrongThread'
+    }
+}
+afterEvaluate {
+    def debugRuntimeClasspath = configurations.getByName('debugRuntimeClasspath')
+    def runtimeElements = debugRuntimeClasspath.elements
+    // Only a head-unit build (minSdk 19) can build :ntda3, so only then do we pull its merged dex
+    // into the guard inputs. A modern DiPlay build would otherwise fail the manifest merge
+    // (shared at 24, ntda3 at 19) before a single test ran.
+    def headUnitBuild = providers.gradleProperty('xcertplayMinSdk').orElse('24').get().toInteger() == 19
+    tasks.register('writeApi19RuntimeClasspathManifest') {
+        // The build mode decides this file's content and the head-unit dex is part of it. Without
+        // both as declared inputs, a modern (jars-only) manifest is reused by an API 19 build and
+        // the dex guard turns into a skip that still reports success.
+        inputs.property('headUnitBuild', headUnitBuild)
+        if (headUnitBuild) {
+            dependsOn ':ntda3:assembleDebug'
+            // Declared as a directory input so a changed merge output invalidates the manifest. It is
+            // guaranteed to exist when this task runs: :ntda3:assembleDebug always writes
+            // mergeDexDebug, and the dependency above runs first (a clean tree fails there instead of
+            // silently recording no dex).
+            inputs.dir(ntda3MergedDexDir)
+                .withPropertyName('ntda3MergedDex')
+                .withPathSensitivity(PathSensitivity.RELATIVE)
+        }
+        inputs.files(debugRuntimeClasspath).withPathSensitivity(PathSensitivity.NONE)
+        outputs.file(api19GuardManifest)
+        doLast {
+            def manifest = api19GuardManifest.get().asFile
+            // Only a head-unit build judges the dex. Recording none for one would silently leave
+            // the guard unable to judge what ships to the car, so it fails instead.
+            def dexes = headUnitBuild
+                ? (ntda3MergedDexDir.listFiles()?.findAll { it.name.endsWith('.dex') }?.sort() ?: [])
+                : []
+            if (headUnitBuild && dexes.isEmpty()) {
+                throw new GradleException(
+                    "API 19 head-unit build: no merged dex under ${ntda3MergedDexDir} after " +
+                        ':ntda3:assembleDebug. The dex guard cannot judge the head-unit artifact.')
+            }
+            manifest.parentFile.mkdirs()
+            def jarLines = runtimeElements.get()
+                .collect { it.asFile }
+                .findAll { it.exists() }
+                .sort()
+                .collect { 'jar ' + it.absolutePath }
+            def dexLines = dexes.collect { 'dex ' + it.absolutePath }
+            // The mode line lets the guard reject a head-unit manifest that records no dex.
+            manifest.text = (['mode ' + (headUnitBuild ? 'head-unit' : 'modern')] + jarLines + dexLines)
+                .join('\n') + '\n'
+        }
+    }
+}
+dependencies {
+    compileOnly libs.androidx.annotation
+    implementation libs.bouncycastle
+    testImplementation libs.junit
+    testImplementation 'org.robolectric:robolectric:4.17'
+    testImplementation 'org.mockito:mockito-core:5.20.0'
+}

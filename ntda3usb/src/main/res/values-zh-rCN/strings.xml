@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="usb_mode_app_name">USB Device 模式</string>
+    <string name="usb_mode_already_device">USB 已是 Device 模式</string>
+    <string name="usb_mode_switched">USB 已切换到 Device 模式（adb 可用）</string>
+    <string name="usb_mode_toggle_unverified">USB 已发送切换，但未在 2 秒内确认进入 Device 模式</string>
+    <string name="usb_mode_switch_rejected">USB 切换拒绝：%1$s</string>
+    <string name="usb_mode_switch_failed">USB 切换失败：%1$s</string>
+</resources>

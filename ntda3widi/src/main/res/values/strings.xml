@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widi_app_name">NTDA3 Wi-Di Test</string>
+    <string name="widi_subtitle">Stock HSAE radio + WifiP2pManager discovery and link probe</string>
+    <string name="widi_channel_label">GO Channel:</string>
+    <string name="widi_channel_auto">Auto (oc=0)</string>
+    <string name="widi_channel_24g">2.4G (ch6)</string>
+    <string name="widi_channel_5g">5G (ch36)</string>
+    <string name="widi_btn_start_go">Start Wi-Di GO (createGroup)</string>
+    <string name="widi_btn_discover">P2P Discover / Listen</string>
+    <string name="widi_btn_refresh">Refresh</string>
+    <string name="widi_btn_stop">Stop Group</string>
+    <string name="widi_btn_reset_persistent">Reset Persistent</string>
+    <string name="widi_card_radio_title">1. Stock Radio &amp; P2P State</string>
+    <string name="widi_card_group_title">2. Wi-Di Group &amp; Join Credentials (Control Plane)</string>
+    <string name="widi_card_peers_title">3. Phone Discovery &amp; Association</string>
+    <string name="widi_card_probe_title">4. Phone TCP/HTTP Data-Plane Verification</string>
+    <string name="widi_card_logs_title">Event Log</string>
+    <string name="widi_peer_connect_client">Connect as Client (intent=0)</string>
+    <string name="widi_peer_connect_go">Connect as GO (intent=15)</string>
+    <string name="widi_f46_notice">Note (F46): On stock NTDA3_P350 bcmdhd.ko, control-plane GO ready (AP-ENABLED / 192.168.49.1) does NOT prove RF beacon emission because cfg-&gt;ap_info is NULL in wl_cfg80211_start_ap. Confirm on-air visibility with a phone Wi-Fi/P2P scan and HTTP probe below.</string>
+</resources>

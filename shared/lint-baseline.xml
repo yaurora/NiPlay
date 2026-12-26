@@ -1,0 +1,3502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 9.3.0" type="baseline" client="gradle" dependencies="false" name="AGP (9.3.0)" variant="all" version="9.3.0">
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="        val bonded = adapter.bondedDevices.orEmpty()"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="2760"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="            device.name?.contains(&quot;iPhone&quot;, ignoreCase = true) == true"
+        errorLine2="            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="2767"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="                    connectedIPhones.joinToString { &quot;${it.name ?: &quot;iPhone&quot;} (${it.address})&quot; },"
+        errorLine2="                                                       ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="2787"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Missing permissions required by BluetoothAdapter.getAddress: android.permission.LOCAL_MAC_ADDRESS"
+        errorLine1="            adapter.address"
+        errorLine2="            ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="3086"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="        wifiManager.startLocalOnlyHotspot(callback, main)"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="224"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="                AudioRecord.Builder()"
+        errorLine2="                ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="175"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="                AudioRecord(source, config.sampleRate, channelMask,"
+        errorLine2="                ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="187"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="            p2pManager.requestGroupInfo(current) { result.set(it); latch.countDown() }"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="89"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="                            p2pManager.createGroup(p2pChannel, createActionListener(attempt, request))"
+        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="249"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="                            p2pManager.createGroup(p2pChannel, config, createActionListener(attempt, request))"
+        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="251"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="            p2pManager.requestGroupInfo(channel) { result.set(it); reply.countDown() }"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="458"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="        p2pManager.requestGroupInfo(channel) {"
+        errorLine2="        ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="687"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with `checkPermission`) or explicitly handle a potential `SecurityException`"
+        errorLine1="            p2pManager.requestGroupInfo(channel) { current ->"
+        errorLine2="            ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="901"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefs(context).edit().putBoolean(KEY_BATTERY_TO_IPHONE, enabled).commit()"
+        errorLine2="                                                                         ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydOutputSettings.kt"
+            line="68"
+            column="74"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefs(context).edit().putString(KEY_CHARGING_CONNECTORS, connectors.name).commit()"
+        errorLine2="                                                                                  ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydOutputSettings.kt"
+            line="82"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefs(context).edit().putBoolean(KEY_WHEEL_SPEED_TO_IPHONE, enabled).commit()"
+        errorLine2="                                                                             ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydOutputSettings.kt"
+            line="89"
+            column="78"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefs(context).edit().putBoolean(KEY_VIDEO_WHILE_PARKED, enabled).commit()"
+        errorLine2="                                                                          ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydOutputSettings.kt"
+            line="98"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        else prefs.edit().remove(&quot;confirmed&quot;).commit()"
+        errorLine2="                                              ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/P2pConfigurationMemory.kt"
+            line="35"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="BlockedPrivateApi"
+        message="Reflective access to TRANSACTION_onCapabilityChanged is forbidden when targeting API 37 and above"
+        errorLine1="            val code = stubType.getDeclaredField(&quot;TRANSACTION_onCapabilityChanged&quot;)"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="45"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.graphics.ImageFormat#PRIVATE`"
+        errorLine1="                width.coerceAtLeast(1), height.coerceAtLeast(1), android.graphics.ImageFormat.PRIVATE, 3,"
+        errorLine2="                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="800"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_VIDEO_HEVC`"
+        errorLine1="        val mime = if (codec == VideoCodec.H265) MediaFormat.MIMETYPE_VIDEO_HEVC"
+        errorLine2="                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1225"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_VIDEO_AVC`"
+        errorLine1="        else MediaFormat.MIMETYPE_VIDEO_AVC"
+        errorLine2="             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1226"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.MediaFormat#KEY_PRIORITY`"
+        errorLine1="                setInteger(MediaFormat.KEY_PRIORITY, 0)"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1347"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.MediaFormat#KEY_OPERATING_RATE`"
+        errorLine1="                if (attempt.operatingRate > 0) setInteger(MediaFormat.KEY_OPERATING_RATE, attempt.operatingRate)"
+        errorLine2="                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1348"
+            column="59"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_VIDEO_HEVC`"
+        errorLine1="        val mime = if (config.codec == VideoCodec.H265) MediaFormat.MIMETYPE_VIDEO_HEVC"
+        errorLine2="                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1565"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_VIDEO_AVC`"
+        errorLine1="        else MediaFormat.MIMETYPE_VIDEO_AVC"
+        errorLine2="             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1566"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.MediaFormat#KEY_SLICE_HEIGHT`"
+        errorLine1="            &quot;stride=${format.intOrNull(MediaFormat.KEY_STRIDE)} slice=${format.intOrNull(MediaFormat.KEY_SLICE_HEIGHT)} &quot; +"
+        errorLine2="                                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1720"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.MediaFormat#KEY_STRIDE`"
+        errorLine1="            &quot;stride=${format.intOrNull(MediaFormat.KEY_STRIDE)} slice=${format.intOrNull(MediaFormat.KEY_SLICE_HEIGHT)} &quot; +"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1720"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_COLOR_RANGE`"
+        errorLine1="            &quot;color=${format.intOrNull(MediaFormat.KEY_COLOR_STANDARD)}/${format.intOrNull(MediaFormat.KEY_COLOR_RANGE)}/${format.intOrNull(MediaFormat.KEY_COLOR_TRANSFER)}&quot;)"
+        errorLine2="                                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1721"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_COLOR_STANDARD`"
+        errorLine1="            &quot;color=${format.intOrNull(MediaFormat.KEY_COLOR_STANDARD)}/${format.intOrNull(MediaFormat.KEY_COLOR_RANGE)}/${format.intOrNull(MediaFormat.KEY_COLOR_TRANSFER)}&quot;)"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1721"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_COLOR_TRANSFER`"
+        errorLine1="            &quot;color=${format.intOrNull(MediaFormat.KEY_COLOR_STANDARD)}/${format.intOrNull(MediaFormat.KEY_COLOR_RANGE)}/${format.intOrNull(MediaFormat.KEY_COLOR_TRANSFER)}&quot;)"
+        errorLine2="                                                                                                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1721"
+            column="140"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.MediaFormat#KEY_STRIDE`"
+        errorLine1="                &quot;stride=${format.intOrNull(MediaFormat.KEY_STRIDE)} &quot; +"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1727"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.MediaFormat#KEY_SLICE_HEIGHT`"
+        errorLine1="                &quot;slice=${format.intOrNull(MediaFormat.KEY_SLICE_HEIGHT)} &quot; +"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1728"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_COLOR_STANDARD`"
+        errorLine1="                &quot;standard=${format.intOrNull(MediaFormat.KEY_COLOR_STANDARD)} &quot; +"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1729"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_COLOR_RANGE`"
+        errorLine1="                &quot;range=${format.intOrNull(MediaFormat.KEY_COLOR_RANGE)} &quot; +"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1730"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_COLOR_TRANSFER`"
+        errorLine1="                &quot;transfer=${format.intOrNull(MediaFormat.KEY_COLOR_TRANSFER)}&quot;,"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1731"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_AUDIO_AAC`"
+        errorLine1="                AudioCodecKind.AAC_LC -> configureCodec(MediaFormat.MIMETYPE_AUDIO_AAC)"
+        errorLine2="                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1994"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_AUDIO_OPUS`"
+        errorLine1="                    configureCodec(MediaFormat.MIMETYPE_AUDIO_OPUS)"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2002"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioAttributes#USAGE_MEDIA`"
+        errorLine1="        AudioChannel.MEDIA -> AudioAttributes.USAGE_MEDIA"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2323"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioAttributes#USAGE_VOICE_COMMUNICATION`"
+        errorLine1="        AudioChannel.PHONE -> AudioAttributes.USAGE_VOICE_COMMUNICATION"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2324"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioAttributes#USAGE_MEDIA`"
+        errorLine1="            AudioAttributes.USAGE_MEDIA"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2329"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioAttributes#USAGE_ASSISTANCE_NAVIGATION_GUIDANCE`"
+        errorLine1="        AudioChannel.NAVIGATION -> AudioAttributes.USAGE_ASSISTANCE_NAVIGATION_GUIDANCE"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2331"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioAttributes#CONTENT_TYPE_MUSIC`"
+        errorLine1="        AudioContentType.MUSIC -> AudioAttributes.CONTENT_TYPE_MUSIC"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2335"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioAttributes#CONTENT_TYPE_SPEECH`"
+        errorLine1="        AudioContentType.SPEECH -> AudioAttributes.CONTENT_TYPE_SPEECH"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2336"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaFormat#KEY_PCM_ENCODING`"
+        errorLine1="                            &quot;pcmEncoding=${outputFormat.intOrNull(MediaFormat.KEY_PCM_ENCODING)}&quot;"
+        errorLine2="                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2481"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.AudioTrack#WRITE_BLOCKING`"
+        errorLine1="        if (sdkInt >= 23) track.write(data, offset, length, AudioTrack.WRITE_BLOCKING)"
+        errorLine2="                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AudioIoCompat.kt"
+            line="10"
+            column="61"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.AudioRecord#READ_BLOCKING`"
+        errorLine1="        if (sdkInt >= 23) record.read(data, offset, length, AudioRecord.READ_BLOCKING)"
+        errorLine2="                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AudioIoCompat.kt"
+            line="14"
+            column="61"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.app.AppOpsManager#MODE_DEFAULT`"
+        errorLine1="            return AppOpsManager.MODE_DEFAULT;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="131"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.media.AudioDeviceInfo#TYPE_BUILTIN_SPEAKER`"
+        errorLine1="                    .firstOrNull { it.type == AudioDeviceInfo.TYPE_BUILTIN_SPEAKER } ?: return null"
+        errorLine2="                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/CallSpeaker.kt"
+            line="22"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 34 (current min is 19): `android.net.wifi.WifiConfiguration.KeyMgmt#WPA2_PSK`"
+        errorLine1="            config.allowedKeyManagement.set(WifiConfiguration.KeyMgmt.WPA2_PSK)"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotConfigWrite.kt"
+            line="146"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 34 (current min is 19): `android.net.wifi.WifiConfiguration.KeyMgmt#WPA2_PSK`"
+        errorLine1="            ManualHotspotSecurity.WPA2 -> saved.allowedKeyManagement.get(WifiConfiguration.KeyMgmt.WPA2_PSK) &amp;&amp;"
+        errorLine2="                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotConfigWrite.kt"
+            line="159"
+            column="74"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.view.KeyEvent#KEYCODE_VOICE_ASSIST`"
+        errorLine1="    fun opensSiri(keyCode: Int): Boolean = keyCode == KeyEvent.KEYCODE_VOICE_ASSIST ||"
+        errorLine2="                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/airplay/CarPlayMediaButton.kt"
+            line="40"
+            column="55"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 30 (current min is 19): `android.net.wifi.WifiManager#UNKNOWN_SSID`"
+        errorLine1="        ?.takeUnless { it == WifiManager.UNKNOWN_SSID || it.isEmpty() }"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiManager.kt"
+            line="130"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#TRANSPORT_WIFI`"
+        errorLine1="                        it.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) &amp;&amp;"
+        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="60"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#TRANSPORT_VPN`"
+        errorLine1="                            !it.hasTransport(NetworkCapabilities.TRANSPORT_VPN)"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="61"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#TRANSPORT_WIFI`"
+        errorLine1="                    if (configured == null) request.addTransportType(NetworkCapabilities.TRANSPORT_WIFI)"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="125"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#NET_CAPABILITY_NOT_VPN`"
+        errorLine1="                        request.addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN).build(), networkCallback)"
+        errorLine2="                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="127"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#NET_CAPABILITY_INTERNET`"
+        errorLine1="                .removeCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="186"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#NET_CAPABILITY_NOT_RESTRICTED`"
+        errorLine1="                .removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED)"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="187"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.net.NetworkCapabilities#NET_CAPABILITY_TRUSTED`"
+        errorLine1="                .removeCapability(NetworkCapabilities.NET_CAPABILITY_TRUSTED)"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="188"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration#BAND_5GHZ`"
+        errorLine1="                        .invoke(builder, preferredChannel, SoftApConfiguration.BAND_5GHZ)"
+        errorLine2="                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="203"
+            column="60"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration#BAND_5GHZ`"
+        errorLine1="                        .invoke(builder, SoftApConfiguration.BAND_5GHZ)"
+        errorLine2="                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="208"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 34 (current min is 26): `android.net.wifi.WifiConfiguration.KeyMgmt#WPA2_PSK`"
+        errorLine1="        val wpa2 = keyManagement.get(WifiConfiguration.KeyMgmt.WPA2_PSK)"
+        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="712"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 29 (current min is 26): `android.net.wifi.WifiConfiguration.KeyMgmt#SAE`"
+        errorLine1="        val sae = keyManagement.get(WifiConfiguration.KeyMgmt.SAE)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="713"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 29 (current min is 26): `android.net.wifi.WifiConfiguration.KeyMgmt#OWE`"
+        errorLine1="        val owe = keyManagement.get(WifiConfiguration.KeyMgmt.OWE)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="714"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 34 (current min is 19): `android.net.wifi.WifiConfiguration.KeyMgmt#WPA2_PSK`"
+        errorLine1="        val wpa2 = keyManagement.get(WifiConfiguration.KeyMgmt.WPA2_PSK)"
+        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ManualHotspotManager.kt"
+            line="344"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 29 (current min is 19): `android.net.wifi.WifiConfiguration.KeyMgmt#SAE`"
+        errorLine1="        val sae = keyManagement.get(WifiConfiguration.KeyMgmt.SAE)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ManualHotspotManager.kt"
+            line="345"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.MediaRecorder.AudioSource#UNPROCESSED`"
+        errorLine1="            MediaRecorder.AudioSource.UNPROCESSED to &quot;UNPROCESSED&quot;,"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneCaptureStats.kt"
+            line="143"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.media.AudioTimestamp#TIMEBASE_MONOTONIC`"
+        errorLine1="            recorder.getTimestamp(timestamp, android.media.AudioTimestamp.TIMEBASE_MONOTONIC) == AudioRecord.SUCCESS"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="575"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaCodecList#REGULAR_CODECS`"
+        errorLine1="        MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos.mapNotNull { info ->"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MtkDecoderTuning.kt"
+            line="69"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_AUDIO_OPUS`"
+        errorLine1="        MediaCodecCompat.decoderNames(MediaFormat.MIMETYPE_AUDIO_OPUS).isNotEmpty()"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusDecoderSupport.kt"
+            line="8"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_AUDIO_OPUS`"
+        errorLine1="            MediaFormat.MIMETYPE_AUDIO_OPUS,"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusEncoder.kt"
+            line="16"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_AUDIO_OPUS`"
+        errorLine1="        MediaCodec.createEncoderByType(MediaFormat.MIMETYPE_AUDIO_OPUS).also {"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusEncoder.kt"
+            line="23"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaCodecList#REGULAR_CODECS`"
+        errorLine1="        MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos.any { info ->"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusEncoderSupport.kt"
+            line="33"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_AUDIO_OPUS`"
+        errorLine1="                it.equals(MediaFormat.MIMETYPE_AUDIO_OPUS, ignoreCase = true)"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusEncoderSupport.kt"
+            line="35"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 23 (current min is 19): `android.telecom.DisconnectCause#LOCAL`"
+        errorLine1="        current.setDisconnected(DisconnectCause(DisconnectCause.LOCAL))"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="99"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 24 (current min is 19): `android.content.pm.PackageManager#MATCH_DISABLED_COMPONENTS`"
+        errorLine1="        val info = manager.getActivityInfo(component, PackageManager.MATCH_DISABLED_COMPONENTS)"
+        errorLine2="                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/transport/UsbPermissionActivityProbe.kt"
+            line="30"
+            column="55"/>
+    </issue>
+
+    <issue
+        id="InlinedApi"
+        message="Field requires API level 21 (current min is 19): `android.media.MediaFormat#MIMETYPE_VIDEO_HEVC`"
+        errorLine1="        MediaCodecCompat.decoderNames(MediaFormat.MIMETYPE_VIDEO_HEVC).isNotEmpty()"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/VideoDecoderSupport.kt"
+            line="8"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.content.Context#getNoBackupFilesDir`"
+        errorLine1="        val dir = File(context.noBackupFilesDir, DIR)"
+        errorLine2="                               ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/adb/AdbKeys.kt"
+            line="35"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="                CompletableFuture&lt;BydAmbientLightPolicy.Snapshot>().also { it.completeExceptionally(error) }"
+        errorLine2="                                                                              ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="63"
+            column="79"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="                CompletableFuture&lt;BydAmbientLightPolicy.Snapshot>().also { it.completeExceptionally(error) }"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="63"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#whenComplete`"
+        errorLine1="            started.whenComplete { snapshot, error -> dispatch {"
+        errorLine2="                    ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="65"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            CompletableFuture&lt;Unit>().also { it.completeExceptionally(error) }"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="81"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="            CompletableFuture&lt;Unit>().also { it.completeExceptionally(error) }"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="81"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#whenComplete`"
+        errorLine1="        future.whenComplete { _, error -> dispatch {"
+        errorLine2="               ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="83"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            CompletableFuture&lt;Unit>().also { it.completeExceptionally(error) }"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="116"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="            CompletableFuture&lt;Unit>().also { it.completeExceptionally(error) }"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="116"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#whenComplete`"
+        errorLine1="        stopped.whenComplete { _, error -> dispatch {"
+        errorLine2="                ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientLampSession.kt"
+            line="118"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#thenApply`"
+        errorLine1="                }).thenApply { BydAmbientLightPolicy.Snapshot(it.frontColor, it.backColor, it.frontBrightness, it.backBrightness, it.area) }"
+        errorLine2="                   ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="45"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#thenApply`"
+        errorLine1="                override fun apply(desired: Triple&lt;Int, Int, Int>) = real.apply(desired.first, desired.second, desired.third).thenApply { Unit }"
+        errorLine2="                                                                                                                              ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="46"
+            column="127"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#thenApply`"
+        errorLine1="                override fun stop() = real.stop().thenApply { Unit }"
+        errorLine2="                                                  ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="47"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="        val result = java.util.concurrent.CompletableFuture&lt;Boolean>()"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="171"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#complete`"
+        errorLine1="                result.complete(true)"
+        errorLine2="                       ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="174"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#handle`"
+        errorLine1="            client.read().handle { _, error -> error == null }.thenCompose { supported ->"
+        errorLine2="                          ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="178"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#thenCompose`"
+        errorLine1="            client.read().handle { _, error -> error == null }.thenCompose { supported ->"
+        errorLine2="                                                               ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="178"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#handle`"
+        errorLine1="                client.stop().handle { _, error ->"
+        errorLine2="                              ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="180"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#complete`"
+        errorLine1="            }.whenComplete { supported, error -> result.complete(error == null &amp;&amp; supported == true) }"
+        errorLine2="                                                        ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="184"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#whenComplete`"
+        errorLine1="            }.whenComplete { supported, error -> result.complete(error == null &amp;&amp; supported == true) }"
+        errorLine2="              ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AmbientMusicController.kt"
+            line="184"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.MediaCodec#releaseOutputBuffer`"
+        errorLine1="                    codec.releaseOutputBuffer(index, targetNs)"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="1693"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 23): `android.media.AudioRouting#getRoutedDevice`"
+        errorLine1="            val listener = AudioRouting.OnRoutingChangedListener { routing -> checkCallRoute(routing.routedDevice) }"
+        errorLine2="                                                                                                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2163"
+            column="102"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 23): `android.media.AudioTrack#addOnRoutingChangedListener`"
+        errorLine1="            if (runCatching { built.addOnRoutingChangedListener(listener, Handler(Looper.getMainLooper())) }.isSuccess) {"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2164"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes#getContentType`"
+        errorLine1="                &quot;usage=${trackAttributes?.usage} contentType=${trackAttributes?.contentType} &quot; +"
+        errorLine2="                                                                                ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2188"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes#getUsage`"
+        errorLine1="                &quot;usage=${trackAttributes?.usage} contentType=${trackAttributes?.contentType} &quot; +"
+        errorLine2="                                          ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2188"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder()`"
+        errorLine1="        AudioAttributes.Builder()"
+        errorLine2="                        ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2270"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder#setUsage`"
+        errorLine1="            .setUsage(usageFor(selection.channel))"
+        errorLine2="             ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2271"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder#setContentType`"
+        errorLine1="            .setContentType(contentTypeFor(selection.contentType))"
+        errorLine2="             ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2272"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder#build`"
+        errorLine1="            .build()"
+        errorLine2="             ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2273"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioFormat.Builder()`"
+        errorLine1="    private fun pcmFormat(encoding: Int, channelMask: Int) = AndroidAudioFormat.Builder()"
+        errorLine2="                                                                                ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2294"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioFormat.Builder#setSampleRate`"
+        errorLine1="        .setSampleRate(format.sampleRate)"
+        errorLine2="         ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2295"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioFormat.Builder#setChannelMask`"
+        errorLine1="        .setChannelMask(channelMask)"
+        errorLine2="         ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2296"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioFormat.Builder#setEncoding`"
+        errorLine1="        .setEncoding(encoding)"
+        errorLine2="         ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2297"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioFormat.Builder#build`"
+        errorLine1="        .build()"
+        errorLine2="         ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2298"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioDeviceInfo#getType`"
+        errorLine1="        if (device?.type == AudioDeviceInfo.TYPE_BUILTIN_EARPIECE) onRoutedToEarpiece?.invoke()"
+        errorLine2="                    ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2622"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioTrack#getRoutedDevice`"
+        errorLine1="        if (mappedChannel == AudioChannel.PHONE) runCatching { checkCallRoute(currentTrack?.routedDevice) }"
+        errorLine2="                                                                                            ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2725"
+            column="93"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `android.media.AudioTrack#removeOnRoutingChangedListener`"
+        errorLine1="            routingListener?.let { listener -> runCatching { track.removeOnRoutingChangedListener(listener) } }"
+        errorLine2="                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AndroidMediaSink.kt"
+            line="2817"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes#getUsage`"
+        errorLine1="            manager.requestAudioFocus(legacyListener, legacyStreamType(attributes?.usage), gain)"
+        errorLine2="                                                                                   ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/compat/AudioFocusRequestCompat.kt"
+            line="40"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioTrack#write`"
+        errorLine1="        if (sdkInt >= 23) track.write(data, offset, length, AudioTrack.WRITE_BLOCKING)"
+        errorLine2="                                ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AudioIoCompat.kt"
+            line="10"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioRecord#read`"
+        errorLine1="        if (sdkInt >= 23) record.read(data, offset, length, AudioRecord.READ_BLOCKING)"
+        errorLine2="                                 ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AudioIoCompat.kt"
+            line="14"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `android.media.AudioTrack#getUnderrunCount`"
+        errorLine1="        if (sdkInt >= 24) track.underrunCount else 0"
+        errorLine2="                                ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/AudioIoCompat.kt"
+            line="21"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        val manager = runCatching { context.getSystemService(BluetoothManager::class.java) }.getOrNull()"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/BluetoothDiagnosticSnapshot.kt"
+            line="39"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="        val result = CompletableFuture&lt;State>()"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="74"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="                result.completeExceptionally(IllegalStateException(&quot;ambient-session-not-active&quot;)); return@execute"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="78"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            pending?.future?.completeExceptionally(java.util.concurrent.CancellationException(&quot;superseded-by-newer-apply&quot;))"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="80"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="        pending?.future?.completeExceptionally(java.util.concurrent.CancellationException(&quot;session-stopping&quot;)); pending = null"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="92"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            pending?.future?.completeExceptionally(java.util.concurrent.CancellationException(&quot;session-stopping&quot;))"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="117"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="        pending?.future?.completeExceptionally(java.util.concurrent.CancellationException(&quot;stale-generation&quot;)); pending = null"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="149"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            command.future.completeExceptionally(java.util.concurrent.CancellationException(&quot;stale-generation&quot;))"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="166"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#complete`"
+        errorLine1="            if (ticket == generation.get()) command.future.complete(parseState(result))"
+        errorLine2="                                                           ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="174"
+            column="60"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            else command.future.completeExceptionally(java.util.concurrent.CancellationException(&quot;stale-generation&quot;))"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="175"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="            command.future.completeExceptionally(t)"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="177"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="        val f = CompletableFuture&lt;T>()"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="183"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Cast to `CompletableFuture` requires API level 24 (current min is 19)"
+        errorLine1="        val f = CompletableFuture&lt;T>()"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="183"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="        if (closed) { f.completeExceptionally(IllegalStateException(&quot;client-closed&quot;)); return f }"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="184"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#completeExceptionally`"
+        errorLine1="        executor.execute { try { f.complete(block()) } catch (t: Throwable) { f.completeExceptionally(t) } }"
+        errorLine2="                                                                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="185"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#complete`"
+        errorLine1="        executor.execute { try { f.complete(block()) } catch (t: Throwable) { f.completeExceptionally(t) } }"
+        errorLine2="                                   ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="185"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#whenComplete`"
+        errorLine1="        stop().whenComplete { _, _ ->"
+        errorLine2="               ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightClient.kt"
+            line="236"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        val adapter = context.getSystemService(BluetoothManager::class.java)?.adapter"
+        errorLine2="                              ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydBluetoothSuspend.kt"
+            line="127"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.LongSupplier#getAsLong`"
+        errorLine1="        createdAt = clock.getAsLong();"
+        errorLine2="                          ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="26"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.LongSupplier#getAsLong`"
+        errorLine1="            heartbeatAt = clock.getAsLong();"
+        errorLine2="                                ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="47"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.Consumer#accept`"
+        errorLine1="            report.accept(&quot;HIDDEN&quot;);"
+        errorLine2="                   ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="48"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.Consumer#accept`"
+        errorLine1="            report.accept(&quot;ERROR QUERY_FAILED&quot;);"
+        errorLine2="                   ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="59"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.Consumer#accept`"
+        errorLine1="            report.accept(&quot;ALREADY_HIDDEN&quot;);"
+        errorLine2="                   ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="64"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.LongSupplier#getAsLong`"
+        errorLine1="            heartbeatAt = queryAt = clock.getAsLong();"
+        errorLine2="                                          ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="71"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.Consumer#accept`"
+        errorLine1="            report.accept(&quot;HIDDEN&quot;);"
+        errorLine2="                   ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="72"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.LongSupplier#getAsLong`"
+        errorLine1="        long now = clock.getAsLong();"
+        errorLine2="                         ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="80"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.LongSupplier#getAsLong`"
+        errorLine1="            else retryAt = clock.getAsLong() + (1L &lt;&lt; (restoreAttempts - 1)) * 1_000;"
+        errorLine2="                                 ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="119"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24, or core library desugaring (current min is 19): `java.util.function.Consumer#accept`"
+        errorLine1="        report.accept(status);"
+        errorLine2="               ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupLease.java"
+            line="126"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#open`"
+        errorLine1="            FileDescriptor fd = Os.open(base + &quot;.status.tmp&quot;, OsConstants.O_CREAT | OsConstants.O_TRUNC |"
+        errorLine2="                                   ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="59"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#O_CREAT`"
+        errorLine1="            FileDescriptor fd = Os.open(base + &quot;.status.tmp&quot;, OsConstants.O_CREAT | OsConstants.O_TRUNC |"
+        errorLine2="                                                              ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="59"
+            column="63"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#O_TRUNC`"
+        errorLine1="            FileDescriptor fd = Os.open(base + &quot;.status.tmp&quot;, OsConstants.O_CREAT | OsConstants.O_TRUNC |"
+        errorLine2="                                                                                    ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="59"
+            column="85"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#O_NOFOLLOW`"
+        errorLine1="                    OsConstants.O_WRONLY | OsConstants.O_NOFOLLOW | OsConstants.O_CLOEXEC, 0600);"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="60"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#O_WRONLY`"
+        errorLine1="                    OsConstants.O_WRONLY | OsConstants.O_NOFOLLOW | OsConstants.O_CLOEXEC, 0600);"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="60"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 27 (current min is 19): `android.system.OsConstants#O_CLOEXEC`"
+        errorLine1="                    OsConstants.O_WRONLY | OsConstants.O_NOFOLLOW | OsConstants.O_CLOEXEC, 0600);"
+        errorLine2="                                                                    ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="60"
+            column="69"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#rename`"
+        errorLine1="            Os.rename(base + &quot;.status.tmp&quot;, base + &quot;.status&quot;);"
+        errorLine2="               ~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="62"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#lstat`"
+        errorLine1="                    if (Os.lstat(command.getPath()).st_uid != 2000 ||"
+        errorLine2="                           ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="89"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.StructStat#st_uid`"
+        errorLine1="                    if (Os.lstat(command.getPath()).st_uid != 2000 ||"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="89"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#lstat`"
+        errorLine1="                            !OsConstants.S_ISREG(Os.lstat(command.getPath()).st_mode)) throw new IOException();"
+        errorLine2="                                                    ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="90"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.OsConstants#S_ISREG`"
+        errorLine1="                            !OsConstants.S_ISREG(Os.lstat(command.getPath()).st_mode)) throw new IOException();"
+        errorLine2="                                         ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="90"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.StructStat#st_mode`"
+        errorLine1="                            !OsConstants.S_ISREG(Os.lstat(command.getPath()).st_mode)) throw new IOException();"
+        errorLine2="                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="90"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#open`"
+        errorLine1="                    FileDescriptor fd = Os.open(command.getPath(), OsConstants.O_RDONLY |"
+        errorLine2="                                           ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="91"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#O_RDONLY`"
+        errorLine1="                    FileDescriptor fd = Os.open(command.getPath(), OsConstants.O_RDONLY |"
+        errorLine2="                                                                   ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="91"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#O_NOFOLLOW`"
+        errorLine1="                            OsConstants.O_NOFOLLOW | OsConstants.O_CLOEXEC, 0);"
+        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="92"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 27 (current min is 19): `android.system.OsConstants#O_CLOEXEC`"
+        errorLine1="                            OsConstants.O_NOFOLLOW | OsConstants.O_CLOEXEC, 0);"
+        errorLine2="                                                     ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="92"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="            manager = shell.getSystemService(AppOpsManager.class);"
+        errorLine2="                            ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="116"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture()`"
+        errorLine1="        val result = CompletableFuture&lt;Boolean>()"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="77"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `java.util.concurrent.CompletableFuture#complete`"
+        errorLine1="            result.complete(supported)"
+        errorLine2="                   ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="82"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#kill`"
+        errorLine1="        android.system.Os.kill(processId.toInt(), 0)"
+        errorLine2="                          ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarPlayCall.kt"
+            line="484"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.system.Os#kill`"
+        errorLine1="        android.system.Os.kill(processId.toInt(), 0)"
+        errorLine2="                          ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarPlayCall.kt"
+            line="489"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Exception requires API level 21 (current min is 19): `android.system.ErrnoException`"
+        errorLine1="    } catch (error: android.system.ErrnoException) {"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarPlayCall.kt"
+            line="491"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.ErrnoException#errno`"
+        errorLine1="        error.errno != android.system.OsConstants.ESRCH"
+        errorLine2="        ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarPlayCall.kt"
+            line="494"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 21 (current min is 19): `android.system.OsConstants#ESRCH`"
+        errorLine1="        error.errno != android.system.OsConstants.ESRCH"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarPlayCall.kt"
+            line="494"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        appContext.getSystemService(android.hardware.display.DisplayManager::class.java)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterBridge.kt"
+            line="183"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.app.ActivityManager#getAppTasks`"
+        errorLine1="                ?.appTasks?.firstOrNull { task ->"
+        errorLine2="                  ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterSong.kt"
+            line="296"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.app.ActivityManager.AppTask#getTaskInfo`"
+        errorLine1="                    isCarPlayTask(task.taskInfo?.baseActivity?.className, task.taskInfo?.topActivity?.className)"
+        errorLine2="                                       ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterSong.kt"
+            line="297"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.app.ActivityManager.AppTask#getTaskInfo`"
+        errorLine1="                    isCarPlayTask(task.taskInfo?.baseActivity?.className, task.taskInfo?.topActivity?.className)"
+        errorLine2="                                                                               ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterSong.kt"
+            line="297"
+            column="80"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 23 (current min is 19): `android.app.ActivityManager.RecentTaskInfo#baseActivity`"
+        errorLine1="                    isCarPlayTask(task.taskInfo?.baseActivity?.className, task.taskInfo?.topActivity?.className)"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterSong.kt"
+            line="297"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 23 (current min is 19): `android.app.ActivityManager.RecentTaskInfo#topActivity`"
+        errorLine1="                    isCarPlayTask(task.taskInfo?.baseActivity?.className, task.taskInfo?.topActivity?.className)"
+        errorLine2="                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterSong.kt"
+            line="297"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.app.ActivityManager.AppTask#moveToFront`"
+        errorLine1="                carplayTask.moveToFront()"
+        errorLine2="                            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterSong.kt"
+            line="310"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 19): `android.media.AudioManager#getAvailableCommunicationDevices`"
+        errorLine1="                val speaker = manager.availableCommunicationDevices"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/CallSpeaker.kt"
+            line="21"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioDeviceInfo#getType`"
+        errorLine1="                    .firstOrNull { it.type == AudioDeviceInfo.TYPE_BUILTIN_SPEAKER } ?: return null"
+        errorLine2="                                      ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/CallSpeaker.kt"
+            line="22"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 19): `android.media.AudioManager#setCommunicationDevice`"
+        errorLine1="                if (!manager.setCommunicationDevice(speaker)) return null"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/CallSpeaker.kt"
+            line="23"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 31 (current min is 19): `android.media.AudioManager#clearCommunicationDevice`"
+        errorLine1="                CallSpeaker { manager.clearCommunicationDevice() }"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/CallSpeaker.kt"
+            line="24"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        val wifi = context.applicationContext.getSystemService(WifiManager::class.java)"
+        errorLine2="                                              ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotConfigWrite.kt"
+            line="123"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.provider.Settings.System#canWrite`"
+        errorLine1="    fun permitted(context: Context): Boolean = Settings.System.canWrite(context)"
+        errorLine2="                                                               ~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotTethering.kt"
+            line="28"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.nsd.NsdServiceInfo#setAttribute`"
+        errorLine1="                setAttribute(key, value)"
+        errorLine2="                ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarPlayBonjour.kt"
+            line="380"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.nsd.NsdServiceInfo#getAttributes`"
+        errorLine1="        val bluetoothId = resolved.attributes"
+        errorLine2="                                   ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarPlayBonjour.kt"
+            line="447"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        runCatching { appContext.getSystemService(BluetoothManager::class.java)?.adapter }"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="206"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `java.util.concurrent.ScheduledThreadPoolExecutor#setRemoveOnCancelPolicy`"
+        errorLine1="            removeOnCancelPolicy = true"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/airplay/CarPlayMediaEngine.kt"
+            line="102"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `java.util.concurrent.ScheduledThreadPoolExecutor#setRemoveOnCancelPolicy`"
+        errorLine1="            removeOnCancelPolicy = true"
+        errorLine2="                                 ~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/airplay/CarPlayMediaEngine.kt"
+            line="102"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager.NetworkCallback()`"
+        errorLine1="        val networkCallback = callback ?: object : ConnectivityManager.NetworkCallback() {"
+        errorLine2="                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="38"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 21 (current min is 19): `android.net.ConnectivityManager.NetworkCallback`"
+        errorLine1="        val networkCallback = callback ?: object : ConnectivityManager.NetworkCallback() {"
+        errorLine2="                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="38"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getInterfaceName`"
+        errorLine1="                    (selected == null &amp;&amp; properties.interfaceName == interfaceName)"
+        errorLine2="                                                    ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="47"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#getAllNetworks`"
+        errorLine1="                connectivity.allNetworks.firstOrNull {"
+        errorLine2="                             ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="54"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#getLinkProperties`"
+        errorLine1="                    connectivity.getLinkProperties(it)?.interfaceName == configured"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="55"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getInterfaceName`"
+        errorLine1="                    connectivity.getLinkProperties(it)?.interfaceName == configured"
+        errorLine2="                                                        ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="55"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#getAllNetworks`"
+        errorLine1="                val networks = connectivity.allNetworks.filter { candidate ->"
+        errorLine2="                                            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="58"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#getNetworkCapabilities`"
+        errorLine1="                    connectivity.getNetworkCapabilities(candidate)?.let {"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="59"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkCapabilities#hasTransport`"
+        errorLine1="                        it.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) &amp;&amp;"
+        errorLine2="                           ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="60"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkCapabilities#hasTransport`"
+        errorLine1="                            !it.hasTransport(NetworkCapabilities.TRANSPORT_VPN)"
+        errorLine2="                                ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="61"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Method reference requires API level 21 (current min is 19): `connectivity::getLinkProperties`"
+        errorLine1="            val properties = network?.let(connectivity::getLinkProperties)"
+        errorLine2="                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="69"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getInterfaceName`"
+        errorLine1="            val name = properties?.interfaceName ?: configured"
+        errorLine2="                                   ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="70"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkAddress#getAddress`"
+        errorLine1="                properties != null -> properties.linkAddresses.map { it.address }"
+        errorLine2="                                                                        ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="73"
+            column="73"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getLinkAddresses`"
+        errorLine1="                properties != null -> properties.linkAddresses.map { it.address }"
+        errorLine2="                                                 ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="73"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#getNetworkCapabilities`"
+        errorLine1="                    val capabilities = connectivity.getNetworkCapabilities(network)"
+        errorLine2="                                                    ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="85"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.wifi.WifiInfo#getFrequency`"
+        errorLine1="                    frequency = info?.frequency?.takeIf { it > 0 }"
+        errorLine2="                                      ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="98"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder#addTransportType`"
+        errorLine1="                    if (configured == null) request.addTransportType(NetworkCapabilities.TRANSPORT_WIFI)"
+        errorLine2="                                                    ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="125"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#registerNetworkCallback`"
+        errorLine1="                    connectivity.registerNetworkCallback("
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="126"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder#addCapability`"
+        errorLine1="                        request.addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN).build(), networkCallback)"
+        errorLine2="                                ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="127"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder#build`"
+        errorLine1="                        request.addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN).build(), networkCallback)"
+        errorLine2="                                                                                          ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="127"
+            column="91"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#getLinkProperties`"
+        errorLine1="                val current = if (network == null) null else connectivity.getLinkProperties(network)"
+        errorLine2="                                                                          ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="133"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkAddress#getAddress`"
+        errorLine1="        properties.interfaceName == interfaceName &amp;&amp; properties.linkAddresses.any { it.address == host } &amp;&amp;"
+        errorLine2="                                                                                       ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="166"
+            column="88"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getInterfaceName`"
+        errorLine1="        properties.interfaceName == interfaceName &amp;&amp; properties.linkAddresses.any { it.address == host } &amp;&amp;"
+        errorLine2="                   ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="166"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getLinkAddresses`"
+        errorLine1="        properties.interfaceName == interfaceName &amp;&amp; properties.linkAddresses.any { it.address == host } &amp;&amp;"
+        errorLine2="                                                                ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="166"
+            column="65"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkAddress#getAddress`"
+        errorLine1="            existingWifiHostAddresses(properties.linkAddresses.map { it.address }, interfaceIndex).toSet() == hosts.toSet()"
+        errorLine2="                                                                        ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="167"
+            column="73"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.LinkProperties#getLinkAddresses`"
+        errorLine1="            existingWifiHostAddresses(properties.linkAddresses.map { it.address }, interfaceIndex).toSet() == hosts.toSet()"
+        errorLine2="                                                 ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="167"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.ConnectivityManager#unregisterNetworkCallback`"
+        errorLine1="                connectivity.unregisterNetworkCallback(registeredCallback)"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="173"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder()`"
+        errorLine1="            NetworkRequest.Builder()"
+        errorLine2="                           ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="185"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder#removeCapability`"
+        errorLine1="                .removeCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)"
+        errorLine2="                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="186"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder#removeCapability`"
+        errorLine1="                .removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED)"
+        errorLine2="                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="187"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.NetworkRequest.Builder#removeCapability`"
+        errorLine1="                .removeCapability(NetworkCapabilities.NET_CAPABILITY_TRUSTED)"
+        errorLine2="                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ExistingWifiNetworkApi21.kt"
+            line="188"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.os.Parcel#readTypedObject`"
+        errorLine1="                        val capability = data.readTypedObject(creator) ?: return true"
+        errorLine2="                                              ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="60"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 33 (current min is 19): `android.os.Parcel#enforceNoDataAvail`"
+        errorLine1="                        data.enforceNoDataAvail()"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="61"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        val usb = context.getSystemService(UsbManager::class.java)"
+        errorLine2="                          ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/transport/IphoneUsbAdbGrant.kt"
+            line="141"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.hardware.usb.UsbDevice#getVersion`"
+        errorLine1="        return usbModeDiagnostic(read, mode, if (Build.VERSION.SDK_INT >= 21) device.version else null,"
+        errorLine2="                                                                                     ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/transport/IphoneUsbHost.kt"
+            line="443"
+            column="86"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder#build`"
+        errorLine1="            AudioAttributes.Builder().setLegacyStreamType(streamType).build()"
+        errorLine2="                                                                      ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/LegacyAudioFallback.kt"
+            line="31"
+            column="71"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder#setLegacyStreamType`"
+        errorLine1="            AudioAttributes.Builder().setLegacyStreamType(streamType).build()"
+        errorLine2="                                      ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/LegacyAudioFallback.kt"
+            line="31"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes.Builder()`"
+        errorLine1="            AudioAttributes.Builder().setLegacyStreamType(streamType).build()"
+        errorLine2="                            ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/LegacyAudioFallback.kt"
+            line="31"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration.Builder()`"
+        errorLine1="                val builder = SoftApConfiguration.Builder()"
+        errorLine2="                                                  ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="189"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration.Builder`"
+        errorLine1="                SoftApConfiguration.Builder::class.java.getMethod(&quot;setSsid&quot;, String::class.java)"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="190"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration.Builder`"
+        errorLine1="                SoftApConfiguration.Builder::class.java.getMethod(&quot;setPassphrase&quot;, String::class.java, Int::class.javaPrimitiveType)"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="192"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration.Builder`"
+        errorLine1="                    SoftApConfiguration.Builder::class.java.getMethod(&quot;setChannel&quot;, Int::class.javaPrimitiveType, Int::class.javaPrimitiveType)"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="202"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration.Builder`"
+        errorLine1="                    SoftApConfiguration.Builder::class.java.getMethod(&quot;setBand&quot;, Int::class.javaPrimitiveType)"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="207"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 36 (current min is 33): `android.net.wifi.SoftApConfiguration.Builder#build`"
+        errorLine1="                    WifiManager.LocalOnlyHotspotCallback::class.java).invoke(wifiManager, builder.build(), executor, callback)"
+        errorLine2="                                                                                                  ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="212"
+            column="99"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.wifi.WifiInfo#getFrequency`"
+        errorLine1="        return connectionInfo.frequency.takeIf { it > 0 }"
+        errorLine2="                              ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ManualHotspotManager.kt"
+            line="241"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioDeviceInfo#getType`"
+        errorLine1="    private fun routeType(recorder: AudioRecord): Int? = runCatching { recorder.routedDevice?.type }.getOrNull()"
+        errorLine2="                                                                                              ~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="437"
+            column="95"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.media.AudioRecord#getRoutedDevice`"
+        errorLine1="    private fun routeType(recorder: AudioRecord): Int? = runCatching { recorder.routedDevice?.type }.getOrNull()"
+        errorLine2="                                                                                ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="437"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `android.media.AudioManager#getActiveRecordingConfigurations`"
+        errorLine1="        val others = manager.activeRecordingConfigurations"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="445"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `android.media.AudioRecordingConfiguration#getClientAudioSessionId`"
+        errorLine1="            .filter { it.clientAudioSessionId != ownSession }"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="446"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `android.media.AudioRecordingConfiguration#getClientAudioSource`"
+        errorLine1="            .map { MicrophoneCaptureStats.sourceName(it.clientAudioSource) }"
+        errorLine2="                                                        ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="447"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 19): `android.media.AudioRecord#getTimestamp`"
+        errorLine1="            recorder.getTimestamp(timestamp, android.media.AudioTimestamp.TIMEBASE_MONOTONIC) == AudioRecord.SUCCESS"
+        errorLine2="                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MicrophoneUplink.kt"
+            line="575"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.MediaCodecList#getCodecInfos`"
+        errorLine1="        MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos.mapNotNull { info ->"
+        errorLine2="                                                      ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MtkDecoderTuning.kt"
+            line="69"
+            column="55"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.MediaCodecList()`"
+        errorLine1="        MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos.mapNotNull { info ->"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/MtkDecoderTuning.kt"
+            line="69"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes#getContentType`"
+        errorLine1="            &quot;usage=${routeAttributes?.usage} contentType=${routeAttributes?.contentType} granted=$result&quot;"
+        errorLine2="                                                                            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/NavigationPromptFocus.kt"
+            line="87"
+            column="77"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.AudioAttributes#getUsage`"
+        errorLine1="            &quot;usage=${routeAttributes?.usage} contentType=${routeAttributes?.contentType} granted=$result&quot;"
+        errorLine2="                                      ~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/NavigationPromptFocus.kt"
+            line="87"
+            column="39"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.MediaCodecList#getCodecInfos`"
+        errorLine1="        MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos.any { info ->"
+        errorLine2="                                                      ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusEncoderSupport.kt"
+            line="33"
+            column="55"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.media.MediaCodecList()`"
+        errorLine1="        MediaCodecList(MediaCodecList.REGULAR_CODECS).codecInfos.any { info ->"
+        errorLine2="        ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/media/OpusEncoderSupport.kt"
+            line="33"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 29 (current min is 19): `android.net.wifi.p2p.WifiP2pGroup#getFrequency`"
+        errorLine1="        val reading = runCatching { group.frequency }"
+        errorLine2="                                          ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/P2pBandVerification.kt"
+            line="42"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="        val manager = context.getSystemService(ConnectivityManager::class.java)"
+        errorLine2="                              ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/PlatformTetheringStart.kt"
+            line="113"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.telecom.Connection#setDisconnected`"
+        errorLine1="        current.setDisconnected(DisconnectCause(DisconnectCause.LOCAL))"
+        errorLine2="                ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="99"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.telecom.DisconnectCause()`"
+        errorLine1="        current.setDisconnected(DisconnectCause(DisconnectCause.LOCAL))"
+        errorLine2="                                ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="99"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.telecom.Connection#destroy`"
+        errorLine1="        current.destroy()"
+        errorLine2="                ~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="100"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.wifi.WifiInfo#getFrequency`"
+        errorLine1="        Station(info?.supplicantState, info?.frequency?.takeIf { it > 0 })"
+        errorLine2="                                             ~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="767"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 21 (current min is 19): `android.net.wifi.WifiManager#is5GHzBandSupported`"
+        errorLine1="        val fiveGhzSupported = runCatching { wifi?.is5GHzBandSupported }.getOrNull()"
+        errorLine2="                                                   ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="773"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 19): `android.content.Context#getSystemService`"
+        errorLine1="            appContext.getSystemService(LocationManager::class.java)?.isLocationEnabledCompat()"
+        errorLine2="                       ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="776"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        Class&lt;?> activityThread = Class.forName(&quot;android.app.ActivityThread&quot;);"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCallPopupTool.java"
+            line="68"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val binder = Class.forName(&quot;android.os.ServiceManager&quot;).getMethod(&quot;getService&quot;, String::class.java)"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="264"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val service = checkNotNull(Class.forName(&quot;android.media.IAudioService\$Stub&quot;)"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="266"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val thread = Class.forName(&quot;android.app.ActivityThread&quot;)"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="346"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val managerClass = Class.forName(&quot;android.hardware.bydauto.BYDAutoDeviceManager&quot;)"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="350"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val audio = Class.forName(&quot;android.hardware.bydauto.audio.BYDAutoAudioDevice&quot;)"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydCarMusicRhythm.kt"
+            line="356"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val sdk = device ?: Class.forName(&quot;android.hardware.bydauto.instrument.BYDAutoInstrumentDevice&quot;)"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydFactoryNavigationOutput.kt"
+            line="19"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val idsClass = Class.forName(&quot;android.hardware.bydauto.BYDAutoFeatureIds\$Instrument&quot;)"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydFactoryNavigationOutput.kt"
+            line="25"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val valueClass = Class.forName(&quot;android.hardware.bydauto.BYDAutoEventValue&quot;)"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydFactoryNavigationOutput.kt"
+            line="28"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="    private fun service(name: String): IBinder? = Class.forName(&quot;android.os.ServiceManager&quot;)"
+        errorLine2="                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotStartMain.kt"
+            line="65"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val wifi = Class.forName(&quot;android.net.wifi.IWifiManager\$Stub&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotStartMain.kt"
+            line="77"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val wifi = Class.forName(&quot;android.net.wifi.IWifiManager\$Stub&quot;)"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotStartMain.kt"
+            line="152"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val service = Class.forName(&quot;android.net.IConnectivityManager\$Stub&quot;)"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarHotspotStartMain.kt"
+            line="180"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            Class.forName(&quot;android.os.ServiceManager&quot;)"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/FceCarPropertyWriter.kt"
+            line="64"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val callbackType = Class.forName(&quot;android.net.wifi.ISoftApCallback&quot;)"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="26"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val callbackType = Class.forName(&quot;android.net.wifi.ISoftApCallback&quot;)"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="42"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val stubType = Class.forName(&quot;android.net.wifi.ISoftApCallback\$Stub&quot;)"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="43"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val capabilityType = Class.forName(&quot;android.net.wifi.SoftApCapability&quot;)"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinCapability.kt"
+            line="44"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val get = Class.forName(&quot;android.os.SystemProperties&quot;).getMethod(&quot;get&quot;, String::class.java)"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinFirmware.kt"
+            line="18"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val service = Class.forName(&quot;android.os.ServiceManager&quot;)"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinPlatform.kt"
+            line="84"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val wifi = Class.forName(&quot;android.net.wifi.IWifiManager\$Stub&quot;)"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/HotspotJoinPlatform.kt"
+            line="86"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val type = Class.forName(&quot;android.net.wifi.WifiManager\$SoftApCallback&quot;)"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotRadioInfo.kt"
+            line="37"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="                runCatching { Class.forName(&quot;android.net.IConnectivityManager&quot;) }"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/PlatformTetheringStart.kt"
+            line="51"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            val binder = Class.forName(&quot;android.os.ServiceManager&quot;)"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/PlatformTetheringStart.kt"
+            line="125"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="            Class.forName(&quot;android.net.IConnectivityManager\$Stub&quot;)"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/PlatformTetheringStart.kt"
+            line="127"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        val service = Class.forName(&quot;android.os.ServiceManager&quot;)"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiScanPauseMain.kt"
+            line="46"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="        return Class.forName(&quot;android.net.wifi.IWifiManager\$Stub&quot;)"
+        errorLine2="               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiScanPauseMain.kt"
+            line="48"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="PrivateApi"
+        message="Accessing internal APIs via reflection is not supported and may not work on all devices or in the future"
+        errorLine1="    listenerType: Class&lt;*>? = runCatching { Class.forName(LISTENER) }.getOrNull(),"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiScanPauseMain.kt"
+            line="63"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="SoonBlockedPrivateApi"
+        message="Reflective access to mService will throw an exception when targeting API 37 and above"
+        errorLine1="            val service = ConnectivityManager::class.java.getDeclaredField(&quot;mService&quot;)"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/PlatformTetheringStart.kt"
+            line="115"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="SoonBlockedPrivateApi"
+        message="Reflective access to mInterface will throw an exception when targeting API 37 and above"
+        errorLine1="        (WifiP2pGroup::class.java.getDeclaredField(&quot;mInterface&quot;).apply { isAccessible = true }.get(group) as? String)"
+        errorLine2="         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="1010"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `usesPermissionFlags` is only used in API level 31 and higher (current min is 19)"
+        errorLine1="        android:usesPermissionFlags=&quot;neverForLocation&quot; />"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="18"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `usesCleartextTraffic` is only used in API level 23 and higher (current min is 19)"
+        errorLine1="    &lt;application android:usesCleartextTraffic=&quot;true&quot;>"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="49"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="WifiManagerPotentialLeak"
+        message="The WIFI_SERVICE must be looked up on the Application context or memory will leak on devices &lt; Android N. Try changing `owner` to `owner.getApplicationContext()`"
+        errorLine1="            owner.getSystemService(Context.WIFI_SERVICE) as? WifiManager"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/CarPlayBonjour.kt"
+            line="178"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="WifiManagerPotentialLeak"
+        message="The WIFI_SERVICE must be looked up on the Application context or memory will leak on devices &lt; Android N. Try changing `appContext` to `appContext.getApplicationContext()`"
+        errorLine1="    private val wifiManager = appContext.getSystemService(Context.WIFI_SERVICE) as? WifiManager"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ManualHotspotManager.kt"
+            line="44"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="WifiManagerPotentialLeak"
+        message="The WIFI_SERVICE must be looked up on the Application context or memory will leak on devices &lt; Android N. Try changing `appContext` to `appContext.getApplicationContext()`"
+        errorLine1="        val info = (appContext.getSystemService(Context.WIFI_SERVICE) as? WifiManager)?.connectionInfo"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="766"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="WifiManagerPotentialLeak"
+        message="The WIFI_SERVICE must be looked up on the Application context or memory will leak on devices &lt; Android N. Try changing `appContext` to `appContext.getApplicationContext()`"
+        errorLine1="        val wifi = appContext.getSystemService(Context.WIFI_SERVICE) as? WifiManager"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="772"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="WrongConstant"
+        message="Must be one or more of: Intent.FLAG_GRANT_READ_URI_PERMISSION, Intent.FLAG_GRANT_WRITE_URI_PERMISSION, Intent.FLAG_FROM_BACKGROUND, Intent.FLAG_DEBUG_LOG_RESOLUTION, Intent.FLAG_EXCLUDE_STOPPED_PACKAGES, Intent.FLAG_INCLUDE_STOPPED_PACKAGES, Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION, Intent.FLAG_GRANT_PREFIX_URI_PERMISSION, Intent.FLAG_ACTIVITY_MATCH_EXTERNAL, Intent.FLAG_ACTIVITY_NO_HISTORY, Intent.FLAG_ACTIVITY_SINGLE_TOP, Intent.FLAG_ACTIVITY_NEW_TASK, Intent.FLAG_ACTIVITY_MULTIPLE_TASK, Intent.FLAG_ACTIVITY_CLEAR_TOP, Intent.FLAG_ACTIVITY_FORWARD_RESULT, Intent.FLAG_ACTIVITY_PREVIOUS_IS_TOP, Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS, Intent.FLAG_ACTIVITY_BROUGHT_TO_FRONT, Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED, Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY, Intent.FLAG_ACTIVITY_CLEAR_WHEN_TASK_RESET, Intent.FLAG_ACTIVITY_NEW_DOCUMENT, Intent.FLAG_ACTIVITY_CLEAR_WHEN_TASK_RESET, Intent.FLAG_ACTIVITY_NO_USER_ACTION, Intent.FLAG_ACTIVITY_REORDER_TO_FRONT, Intent.FLAG_ACTIVITY_NO_ANIMATION, Intent.FLAG_ACTIVITY_CLEAR_TASK, Intent.FLAG_ACTIVITY_TASK_ON_HOME, Intent.FLAG_ACTIVITY_RETAIN_IN_RECENTS, Intent.FLAG_ACTIVITY_LAUNCH_ADJACENT, Intent.FLAG_ACTIVITY_REQUIRE_NON_BROWSER, Intent.FLAG_ACTIVITY_REQUIRE_DEFAULT, Intent.FLAG_RECEIVER_REGISTERED_ONLY, Intent.FLAG_RECEIVER_REPLACE_PENDING, Intent.FLAG_RECEIVER_FOREGROUND, Intent.FLAG_RECEIVER_NO_ABORT, Intent.FLAG_RECEIVER_VISIBLE_TO_INSTANT_APPS"
+        errorLine1="        addFlags(FLAG_RECEIVER_INCLUDE_BACKGROUND)"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterBridge.kt"
+            line="198"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="WrongConstant"
+        message="Must be one of: BluetoothAdapter.STATE_DISCONNECTED, BluetoothAdapter.STATE_CONNECTING, BluetoothAdapter.STATE_CONNECTED, BluetoothAdapter.STATE_DISCONNECTING"
+        errorLine1="                    adapter.getProfileConnectionState(profile) == BluetoothProfile.STATE_CONNECTED"
+        errorLine2="                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="3042"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="UnspecifiedRegisterReceiverFlag"
+        message="`receiver` is missing `RECEIVER_EXPORTED` or `RECEIVER_NOT_EXPORTED` flag for unprotected broadcasts registered for an IntentFilter that cannot be inspected by lint"
+        errorLine1="            appContext.registerReceiver(receiver, filter)"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/transport/IphoneUsbHost.kt"
+            line="422"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnspecifiedRegisterReceiverFlag"
+        message="`receiver` is missing `RECEIVER_EXPORTED` or `RECEIVER_NOT_EXPORTED` flag for unprotected broadcasts registered for an IntentFilter that cannot be inspected by lint"
+        errorLine1="            context.registerReceiver(receiver, filter, senderPermission(context), null)"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/transport/UsbPermissionBroadcast.kt"
+            line="21"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of `scheduleAtFixedRate` is strongly discouraged because it can lead to unexpected behavior when Android processes become cached (tasks may unexpectedly execute hundreds or thousands of times in quick succession when a process changes from cached to uncached); prefer using `scheduleWithFixedDelay`"
+        errorLine1="        watchdog.scheduleAtFixedRate({"
+        errorLine2="        ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydAmbientLightWorker.kt"
+            line="86"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of `scheduleAtFixedRate` is strongly discouraged because it can lead to unexpected behavior when Android processes become cached (tasks may unexpectedly execute hundreds or thousands of times in quick succession when a process changes from cached to uncached); prefer using `scheduleWithFixedDelay`"
+        errorLine1="            Executors.newSingleThreadScheduledExecutor { runnable ->"
+        errorLine2="            ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterBridge.kt"
+            line="57"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of `scheduleAtFixedRate` is strongly discouraged because it can lead to unexpected behavior when Android processes become cached (tasks may unexpectedly execute hundreds or thousands of times in quick succession when a process changes from cached to uncached); prefer using `scheduleWithFixedDelay`"
+        errorLine1="            Executors.newSingleThreadScheduledExecutor { runnable ->"
+        errorLine2="            ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/BydClusterMapPause.kt"
+            line="47"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        val id = resources.getIdentifier(name, &quot;drawable&quot;, context.packageName)"
+        errorLine2="                           ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/ClusterTurnCardView.kt"
+            line="259"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        val id = resources.getIdentifier(name, &quot;string&quot;, context.packageName)"
+        errorLine2="                           ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/ClusterTurnCardView.kt"
+            line="268"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of `scheduleAtFixedRate` is strongly discouraged because it can lead to unexpected behavior when Android processes become cached (tasks may unexpectedly execute hundreds or thousands of times in quick succession when a process changes from cached to uncached); prefer using `scheduleWithFixedDelay`"
+        errorLine1="            Executors.newSingleThreadScheduledExecutor { runnable ->"
+        errorLine2="            ^">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/hud/FceClusterBridge.kt"
+            line="34"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.LOLLIPOP)` instead of `@TargetApi` to propagate the requirement to users of `IphoneCarPlayConfigurationApi21`"
+        errorLine1="@TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/transport/IphoneCarPlayConfigurationApi21.kt"
+            line="18"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.O)` instead of `@TargetApi` to propagate the requirement to users of `LocalOnlyHotspotManager`"
+        errorLine1="@TargetApi(Build.VERSION_CODES.O)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="31"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.R)` instead of `@TargetApi` to propagate the requirement to callers of `readSoftApConfiguration`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.R)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="418"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(36)` instead of `@TargetApi` to propagate the requirement to callers of `readConfiguredChannel`"
+        errorLine1="    @TargetApi(36)"
+        errorLine2="    ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="462"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.R)` instead of `@TargetApi` to propagate the requirement to callers of `readLegacySoftApChannel`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.R)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="477"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.R)` instead of `@TargetApi` to propagate the requirement to callers of `readLegacySoftApBandLabel`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.R)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="528"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.R)` instead of `@TargetApi` to propagate the requirement to callers of `mapSoftApSecurity`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.R)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/LocalOnlyHotspotManager.kt"
+            line="691"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(36)` instead of `@TargetApi` to propagate the requirement to users of `PublicTethering`"
+        errorLine1="    @TargetApi(36)"
+        errorLine2="    ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/ManualHotspotInterfaces.kt"
+            line="168"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(26)` instead of `@TargetApi` to propagate the requirement to callers of `tune`"
+        errorLine1="    @TargetApi(26)"
+        errorLine2="    ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/TcpLiveness.kt"
+            line="37"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.O)` instead of `@TargetApi` to propagate the requirement to callers of `place`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.O)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="36"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.O)` instead of `@TargetApi` to propagate the requirement to callers of `create`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.O)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="79"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.O)` instead of `@TargetApi` to propagate the requirement to users of `PhoneAudioConnectionService`"
+        errorLine1="@TargetApi(Build.VERSION_CODES.O)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="109"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.O)` instead of `@TargetApi` to propagate the requirement to users of `PhoneAudioConnection`"
+        errorLine1="@TargetApi(Build.VERSION_CODES.O)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/TelecomPhoneAudioBackend.kt"
+            line="132"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.O)` instead of `@TargetApi` to propagate the requirement to users of `VoipCallWatcher`"
+        errorLine1="@TargetApi(Build.VERSION_CODES.O)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/telecom/VoipCallWatcher.kt"
+            line="25"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.Q)` instead of `@TargetApi` to propagate the requirement to callers of `awaitUsableGroup`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.Q)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="509"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.Q)` instead of `@TargetApi` to propagate the requirement to callers of `logP2pState`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.Q)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="799"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="HardwareIds"
+        message="Using `getAddress` to get device identifiers is not recommended"
+        errorLine1="            adapter.address"
+        errorLine2="            ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/orchestration/CarPlayController.kt"
+            line="3086"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardwareIds"
+        message="Using `getString` to get device identifiers is not recommended"
+        errorLine1="        val id = runCatching { Settings.Secure.getString(appContext.contentResolver, Settings.Secure.ANDROID_ID) }"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/shilapi/xcertplay/network/WifiP2pGroupManager.kt"
+            line="66"
+            column="32"/>
+    </issue>
+
+</issues>

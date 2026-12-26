@@ -1,0 +1,76 @@
+# Android Studio and local IDE state
+.idea/
+*.iml
+.vscode/
+
+# Gradle and local tooling
+.gradle/
+.kotlin/
+.android-sdk/
+build/
+local.properties
+
+# Native build output
+.cxx/
+.externalNativeBuild/
+captures/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+*.pyo
+
+# Certificates, private keys, signing material, and installable artifacts (never commit)
+.private/
+*.jks
+*.keystore
+release-signing.properties
+*.pk8
+*.p7b
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+!ntda3/src/main/res/raw/niplay_ota_ca_roots.crt
+*.env
+*.apk
+*.aab
+
+# Reversed firmware dumps and disassembly artifacts
+/stock_images/
+docs/architecture/api19-reverse/
+docs/architecture/API19_FINDINGS.md
+docs/architecture/API19_PORT_*.md
+*.ko
+*.dex
+*.dmg
+*.img
+
+# Local agent configs, rules, skills, scratch state, and private tooling
+AGENTS.md
+CLAUDE.md
+GLOSSARY.md
+.agents/
+.claude/
+.codex/
+.cursor/
+.pi/
+.archify/
+.scratch/
+.worktrees/
+/agent_docs/
+docs/agents/
+docs/issues/
+docs/runbooks/
+docs/adr/
+designs/
+site/
+infra/
+.cloudflare/
+node_modules/
